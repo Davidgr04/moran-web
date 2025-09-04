@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Helados Morán</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>🍦 Helados Morán</h1>
+  </header>
+  <nav class="nav-principal" id="menu">
+  <a href="#historia">Historia</a>
+  <a href="#carta">Carta</a>
+  <a href="#productos">Productos</a>
+  <a href="#reseñas">Reseñas</a>
+  <a href="#contacto">Información</a>
+</nav>
+
+    <section id="historia" class="historia">
+      <h2 onclick="toggleHistoria()">📖 BIENVENIDOS AL SABOR <span id="toggleTexto">[Ver más]</span></h2>
+      <div id="contenidoHistoria" class="oculto">
+        <p><strong>Helados Morán</strong> fue fundado por Carlos Morán en Ciudad Real en 1926, aunque la tradición familiar se remonta a una generación anterior en Ibi, Alicante. Dos hermanos de esa familia emigraron y se establecieron primero en Puertollano en 1924, y Carlos fundó Helados Morán en Ciudad Real en 1926. Actualmente, es una heladería familiar dirigida por la cuarta generación, con una historia de casi 100 años en la ciudad y conocida por sus helados artesanales elaborados con productos naturales y una gran variedad de sabores.</p>
+
+        <h3>🍧 Orígenes y Fundación</h3>
+        <ul>
+          <li>La familia Morán tiene una tradición heladera que se originó en Ibi, un pueblo de Alicante.</li>
+          <li>Dos hermanos de esta familia se establecieron en Puertollano en 1924.</li>
+          <li>En 1926, uno de los hermanos, Carlos, fundó Helados Morán en Ciudad Real, dando inicio a la marca en la ciudad.</li>
+        </ul>
+
+        <h3>🍦 Negocio familiar y tradición artesanal</h3>
+        <ul>
+          <li>Helados Morán es un negocio familiar dirigido actualmente por la cuarta generación de la familia Morán.</li>
+          <li>La heladería destaca por su proceso de elaboración muy artesanal y el uso de productos naturales.</li>
+          <li>A lo largo de sus casi 100 años de historia, se han especializado en helados y granizados.</li>
+        </ul>
+
+        <h3>🏛️ Legado en Ciudad Real</h3>
+        <ul>
+          <li>Helados Morán se ha convertido en un establecimiento emblemático en Ciudad Real, especialmente en la Plaza Mayor.</li>
+          <li>Ofrecen una amplia variedad de sabores, que suelen alternarse a lo largo del año.</li>
+        </ul>
+      </div>
+    </section>
+  <main>
+    <section class="bienvenida">
+      <h2>¡Bienvenido a Helados Morán!</h2>
+      <p>Los mejores helados artesanales desde 1926. Ven y descubre nuestros sabores únicos.</p>
+      <nav>
+        <a id="carta" class="boton" href="CARTA_ABRIL_2025.pdf" download="CARTA_ABRIL_2025.pdf">Descargar la Carta</a>
+      </nav>
+    </section>
+<section id="productos" class="productos">
+  <h2>🍨 Nuestros Productos</h2>
+  <div class="productos-container">
+    <div class="producto">
+      <div class="icono">🍦</div>
+      <h3>Helado</h3>
+      <p>Cada helado es una creación única, elaborada con ingredientes cuidadosamente seleccionados y una habilidad artesanal perfeccionada a lo largo de muchos años de experiencia.</p>
+    </div>
+    <div class="producto">
+      <div class="icono">☕</div>
+      <h3>Café</h3>
+      <p>Si buscas un espresso intenso o un capuchino suave, nuestra cafetería es la opción perfecta. Descubre la cafetería que te deja sin aliento.</p>
+    </div>
+    <div class="producto">
+      <div class="icono">🧇</div>
+      <h3>Pastas</h3>
+      <p>Cada una de nuestras creaciones está elaborada con pasión y dedicación, reflejando la excelencia de la repostería.</p>
+    </div>
+  </div>
+</section>
+
+    <section id="contacto" class="contacto">
+      <h2>📍 Información</h2>
+      <p><strong>Dirección:</strong> Pl. Mayor, 21, 13001 Ciudad Real</p>
+      <p><strong>Teléfono:</strong> <a href="tel:+34601143057">601 14 30 57</a></p>
+      
+      <h3>Horario</h3>
+      <table>
+        <tbody>
+          <tr><td>Lunes</td><td>9:00–23:00</td></tr>
+          <tr><td>Martes</td><td>9:00–23:00</td></tr>
+          <tr><td>Miércoles</td><td>9:00–23:00</td></tr>
+          <tr><td>Jueves</td><td>9:00–23:00</td></tr>
+          <tr><td>Viernes</td><td>9:00–24:00</td></tr>
+          <tr><td>Sábado</td><td>9:00–24:00</td></tr>
+          <tr><td>Domingo</td><td>Cerrado</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+    <section class="video-presentacion">
+      <h2>🎥 Conocé más sobre Helados Morán</h2>
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/ixXvIUgieV0" 
+          title="Video de Helados Morán" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="instagram">
+      <h2>📸 Seguinos en Instagram</h2>
+      <p>Descubrí nuestros sabores, eventos y más en nuestras redes.</p>
+      <a href="https://www.instagram.com/heladosmorancreal/?hl=es" target="_blank" class="boton-instagram">Ver Instagram</a>
+    </section>
+
+<section id="reseñas" class="reseñas">
+  <h2>⭐ Reseñas de Clientes</h2>
+  <p>¡Mira lo que nuestros clientes dicen sobre Helados Morán en Google!</p>
+  <a href="https://www.google.com/maps/place/HELADOS+MOR%C3%81N/@38.9855606,-3.9308642,17z/data=!4m16!1m7!3m6!1s0xd6bc36ac210ce9d:0x115996ef471e5066!2sHELADOS+MOR%C3%81N!8m2!3d38.9855565!4d-3.9282893!16s%2Fg%2F11b7m96_fn!3m7!1s0xd6bc36ac210ce9d:0x115996ef471e5066!8m2!3d38.9855565!4d-3.9282893!9m1!1b1!16s%2Fg%2F11b7m96_fn?entry=ttu&g_ep=EgoyMDI1MDgzMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="boton-reseñas">
+    Ver Reseñas en Google
+  </a>
+</section>
+
+
+  <footer>
+    <p>&copy; 2025 Helados Morán. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
